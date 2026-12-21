@@ -1,0 +1,6 @@
+{
+  "name": "AIESEC Mail Studio — Disparo Individual Blue November",
+  "description": "Disparador de e-mails individualizados (sem cópia oculta) via Gmail API com limpeza de planilha, controle de levas e prévia da campanha Blue November.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
