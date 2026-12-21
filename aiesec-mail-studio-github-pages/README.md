@@ -1,4 +1,4 @@
-# AIESEC Mail Studio (Versão Limpa para GitHub Pages)
+# AIESEC Mail Studio 
 
 Disparador de e-mails individualizados (**To: único**, sem cópia oculta / BCC) via Gmail API com higienização de planilha, prévia e controle de levas.
 
